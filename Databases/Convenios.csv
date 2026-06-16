@@ -1,0 +1,5 @@
+Nome,Cor,Prazo de repasse (dias),Valor padrão da sessão,Forma de faturamento,Contato administrativo,Observações,Ativo
+Unimed,Azul,30,120,Mensal,,Repasse em lote,TRUE
+Bradesco,Verde,45,110,Mensal,,Prazo mais longo,TRUE
+SulAmérica,Amarelo,30,115,Mensal,,Conferir regras,TRUE
+Particular,Cinza,0,180,Por sessão,,Pagamentos diretos,TRUE

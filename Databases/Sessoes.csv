@@ -1,0 +1,4 @@
+Título,Paciente,Data e hora,Status da sessão,Formato,Confirmação enviada,Confirmado pelo paciente,Valor,Convênio,Pagamento recebido,Data do recebimento,Observações rápidas,ID Evento Google,Sincronizado com Google,Link do evento,Enviar confirmação?,Mensagem enviada em,Status WhatsApp,Resposta do paciente,Última sincronização,Lançamento financeiro criado,Evolução criada automaticamente
+Sessão | Ana C. | 16/06/2026,Ana C.,2026-06-16 14:00,Agendada,Online,FALSE,FALSE,180,Particular,FALSE,,Primeira sessão,,,,TRUE,,Pendente,,,FALSE,FALSE
+Sessão | Beatriz M. | 17/06/2026,Beatriz M.,2026-06-17 10:00,Confirmada,Presencial,TRUE,TRUE,120,Unimed,FALSE,,Retorno semanal,,,,TRUE,2026-06-16 10:00,Respondido,Confirmo,,FALSE,FALSE
+Sessão | Carlos R. | 18/06/2026,Carlos R.,2026-06-18 16:00,Agendada,Online,FALSE,FALSE,110,Bradesco,FALSE,,Aguardando confirmação,,,,TRUE,,Pendente,,,FALSE,FALSE

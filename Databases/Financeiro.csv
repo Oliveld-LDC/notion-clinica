@@ -1,0 +1,4 @@
+Título,Paciente,Sessão,Convênio,Tipo,Origem,Valor,Data prevista,Data recebida,Status financeiro,Competência,Observações,Criado por automação,Última atualização,ID externo
+Entrada | Ana C. | 06/2026,Ana C.,Sessão | Ana C. | 16/06/2026,Particular,Entrada,Particular,180,2026-06-16,,Pendente,06/2026,,FALSE,,
+Repasse pendente | Beatriz M. | 06/2026,Beatriz M.,Sessão | Beatriz M. | 17/06/2026,Unimed,Repasse pendente,Convênio,120,2026-07-17,,Previsto,06/2026,,FALSE,,
+Repasse pendente | Carlos R. | 06/2026,Carlos R.,Sessão | Carlos R. | 18/06/2026,Bradesco,Repasse pendente,Convênio,110,2026-08-02,,Previsto,06/2026,,FALSE,,

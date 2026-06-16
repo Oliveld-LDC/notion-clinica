@@ -1,0 +1,4 @@
+Nome de exibição,Código,Tipo,Status,Convênio,Tags,Cor do paciente,Telefone,WhatsApp,Email,Dia preferencial,Horário preferencial,Valor da sessão,Forma de pagamento,Data de início,Observações administrativas
+Ana C.,PAC-001,Particular,Ativo,Particular,"Adulto,Online,Particular",Azul,,,ana@example.com,Segunda,14:00,180,Pix,2026-06-01,
+Beatriz M.,PAC-002,Convênio,Ativo,Unimed,"Adulto,Presencial,Unimed",Verde,,,beatriz@example.com,Quarta,10:00,120,Convênio,2026-06-02,
+Carlos R.,PAC-003,Convênio,Pausado,Bradesco,"Adolescente,Online,Bradesco",Amarelo,,,carlos@example.com,Sexta,16:00,110,Convênio,2026-06-05,
